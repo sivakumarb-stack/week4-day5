@@ -56,3 +56,38 @@ Available in First_Half/screenshots.
 ### Conclusion
 Successfully integrated FastAPI with a local LLM
 and tested resume analysis and input validation.
+## Second Half - Testing and Evaluation
+
+### Tools Used
+- Pytest
+- FastAPI TestClient
+- unittest.mock
+- pytest-cov
+
+### Testing Results
+- Total test cases: 9
+- Passed: 9
+- Failed: 0
+- Code coverage: 100%
+- Warnings: 1 (Deprecation warning)
+
+### Error Handling Tested
+- Empty resume
+- Empty job description
+- Missing required fields
+- LLM timeout
+- Ollama connection error
+- Invalid LLM response
+- Successful resume analysis using mock response
+
+### Coverage Report
+- Total statements: 42
+- Missing statements: 0
+- HTML report: Second_Half/htmlcov/index.html
+
+### Screenshots
+Available in Second_Half/screenshots.
+
+### Conclusion
+Successfully implemented automated API testing and
+achieved 100% statement coverage for main.py.
