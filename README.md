@@ -91,3 +91,49 @@ Available in Second_Half/screenshots.
 ### Conclusion
 Successfully implemented automated API testing and
 achieved 100% statement coverage for main.py.
+## Additional Features
+
+- Local LLM integration using Ollama
+- Structured JSON output using Pydantic
+- PDF and TXT resume upload
+- Maximum file size: 5 MB
+- Resume token limit: 4000 (estimated using tiktoken)
+- Retry mechanism with exponential backoff
+- Request ID and logging
+- Token usage tracking
+- Zero external LLM API cost
+- Batch resume analysis (up to 10 resumes)
+- Concurrent processing (2 resumes per batch at a time)
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | / | Welcome message |
+| GET | /health | Health check |
+| POST | /analyze | Resume text analysis |
+| POST | /analyze-file | PDF/TXT resume analysis |
+| POST | /analyze-batch | Multiple resume analysis |
+
+## Testing Results
+
+- Total tests: 21
+- Passed: 21
+- Failed: 0
+- Warnings: 1
+- Statement coverage: 100%
+- Execution time: 10.85 seconds
+
+## Run Tests
+
+```bash
+python -m pytest Second_Half/test_main.py -v --cov=First_Half.main --cov-report=term-missing --cov-report=html:Second_Half/htmlcov
+```
+
+## Run Application
+
+```bash
+python -m uvicorn First_Half.main:app --reload
+```
+
+Swagger UI: http://127.0.0.1:8000/docs
