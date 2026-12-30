@@ -1,0 +1,58 @@
+# Week 4 Day 5 - AI Resume Analyzer
+
+## First Half - FastAPI Integration
+
+### Objective
+Build a REST API for resume analysis and job matching
+using FastAPI and a local Ollama LLM.
+
+### Technologies Used
+- Python
+- FastAPI
+- Uvicorn
+- Ollama
+- Qwen2.5:1.5b
+- Pydantic
+- Swagger UI
+
+### API Endpoints
+- GET / - Welcome message
+- GET /health - Health check
+- POST /analyze - Resume analysis and job matching
+
+### Features
+- Resume and job description validation
+- AI-based resume analysis
+- Candidate matching score
+- Matched and missing skills
+- Token usage tracking
+- Estimated API cost
+- Error handling
+
+### How to Run
+
+```bash
+pip install -r requirements.txt
+```
+
+Copy .env.example to .env and ensure Ollama is running.
+
+```bash
+python -m uvicorn First_Half.main:app --reload
+```
+
+Swagger UI:
+http://127.0.0.1:8000/docs
+
+### Testing Results
+- Valid request: 200 OK
+- Empty resume: 400 Bad Request
+- Empty job description: 400 Bad Request
+- Missing required field: 422 Validation Error
+
+### Screenshots
+Available in First_Half/screenshots.
+
+### Conclusion
+Successfully integrated FastAPI with a local LLM
+and tested resume analysis and input validation.
